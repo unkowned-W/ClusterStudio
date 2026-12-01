@@ -1,0 +1,15 @@
+Preview: http://127.0.0.1:55476/  (Ctrl+C to stop)
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/snapshot HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/mineru-key/status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "POST /api/batch-file/latest HTTP/1.1" 400 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "POST /api/batch-file/latest HTTP/1.1" 400 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/model/status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/snapshot HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/csd-env HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /api/review/inventory?kind=linked&q=&hide_linked=1 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:36:33] code 404, message Not Found
+127.0.0.1 - - [01/Dec/2026 19:36:33] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [01/Dec/2026 19:36:37] "GET /api/docs/manual_web.md HTTP/1.1" 200 -
